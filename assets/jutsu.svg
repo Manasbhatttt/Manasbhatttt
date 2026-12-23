@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Jutsu mastery</title>
+  <desc id="d">Laravel and PHP, Rasengan of the backend: 85 percent. Postgres, sealing technique: 78 percent. AWS, summoning the cloud: 72 percent. JavaScript, shadow clone of the frontend: 75 percent. Python, AI eye technique: 65 percent. Napping, forbidden technique: 100 percent.</desc>
+  <defs>
+    <clipPath id="c"><rect width="1200" height="300" rx="16"/></clipPath>
+    <linearGradient id="chakra" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f7bff"/><stop offset="1" stop-color="#7fd4ff"/>
+    </linearGradient>
+    <linearGradient id="fire" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff5a1a"/><stop offset="1" stop-color="#ffd166"/>
+    </linearGradient>
+    <style>
+      .fill { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: grow 1.6s cubic-bezier(.2,.8,.2,1) forwards; }
+      .d1 { animation-delay: .15s; } .d2 { animation-delay: .3s; } .d3 { animation-delay: .45s; } .d4 { animation-delay: .6s; } .d5 { animation-delay: .75s; }
+      .flow { animation: flow 1.2s linear infinite; }
+      .swirl { transform-origin: 1100px 150px; animation: spin 3s linear infinite; }
+      @keyframes grow { to { transform: scaleX(1); } }
+      @keyframes flow { to { stroke-dashoffset: -24; } }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fill { transform: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)" font-family="'Segoe UI', Verdana, Helvetica, Arial, sans-serif">
+    <rect width="1200" height="300" fill="#0f1424"/>
+    <text x="40" y="44" font-size="22" font-weight="900" fill="#7fd4ff" letter-spacing="6">JUTSU MASTERY</text>
+    <g font-size="16" fill="#e6ecff">
+      <text x="40" y="88"><tspan font-weight="800">Laravel / PHP</tspan><tspan fill="#8a96b8">  rasengan of the backend</tspan></text>
+      <text x="40" y="126"><tspan font-weight="800">Postgres</tspan><tspan fill="#8a96b8">  sealing technique</tspan></text>
+      <text x="40" y="164"><tspan font-weight="800">AWS</tspan><tspan fill="#8a96b8">  summoning: the cloud</tspan></text>
+      <text x="40" y="202"><tspan font-weight="800">JavaScript</tspan><tspan fill="#8a96b8">  shadow clone of the frontend</tspan></text>
+      <text x="40" y="240"><tspan font-weight="800">Python</tspan><tspan fill="#8a96b8">  AI eye technique</tspan></text>
+      <text x="40" y="278"><tspan font-weight="800">Napping</tspan><tspan fill="#ff9f43">  forbidden technique</tspan></text>
+    </g>
+    <g>
+      <rect x="440" y="76" width="520" height="14" rx="7" fill="#1e2740"/><rect class="fill" x="440" y="76" width="442" height="14" rx="7" fill="url(#chakra)"/>
+      <rect x="440" y="114" width="520" height="14" rx="7" fill="#1e2740"/><rect class="fill d1" x="440" y="114" width="406" height="14" rx="7" fill="url(#chakra)"/>
+      <rect x="440" y="152" width="520" height="14" rx="7" fill="#1e2740"/><rect class="fill d2" x="440" y="152" width="374" height="14" rx="7" fill="url(#chakra)"/>
+      <rect x="440" y="190" width="520" height="14" rx="7" fill="#1e2740"/><rect class="fill d3" x="440" y="190" width="390" height="14" rx="7" fill="url(#chakra)"/>
+      <rect x="440" y="228" width="520" height="14" rx="7" fill="#1e2740"/><rect class="fill d4" x="440" y="228" width="338" height="14" rx="7" fill="url(#chakra)"/>
+      <rect x="440" y="266" width="520" height="14" rx="7" fill="#1e2740"/><rect class="fill d5" x="440" y="266" width="520" height="14" rx="7" fill="url(#fire)"/>
+    </g>
+    <g font-size="15" font-weight="800" fill="#e6ecff" text-anchor="end">
+      <text x="1020" y="88">85%</text><text x="1020" y="126">78%</text><text x="1020" y="164">72%</text>
+      <text x="1020" y="202">75%</text><text x="1020" y="240">65%</text><text x="1020" y="278" fill="#ff9f43">100%</text>
+    </g>
+    <!-- spinning chakra sphere -->
+    <circle cx="1100" cy="150" r="54" fill="#2f7bff" opacity=".18"/>
+    <circle cx="1100" cy="150" r="38" fill="#7fd4ff" opacity=".35"/>
+    <g class="swirl" fill="none" stroke="#e6f7ff" stroke-width="3" stroke-linecap="round">
+      <path d="M1100 150 m-30 0 a30 30 0 0 1 30 -30"/>
+      <path d="M1100 150 m30 0 a30 30 0 0 1 -30 30"/>
+      <path d="M1100 150 m0 -18 a18 18 0 0 1 18 18"/>
+      <path d="M1100 150 m0 18 a18 18 0 0 1 -18 -18"/>
+    </g>
+    <circle cx="1100" cy="150" r="10" fill="#ffffff"/>
+  </g>
+</svg>

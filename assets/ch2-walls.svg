@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-labelledby="t">
+  <title id="t">Chapter 2: Beyond the walls, also known as production</title>
+  <defs>
+    <clipPath id="c"><rect width="1200" height="150" rx="14"/></clipPath>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a1d1d"/><stop offset="1" stop-color="#c4542b"/>
+    </linearGradient>
+    <pattern id="bricks" width="60" height="24" patternUnits="userSpaceOnUse">
+      <rect width="60" height="24" fill="#8f7e6a"/>
+      <path d="M0 12H60M30 0V12M0 12V24M60 12V24" stroke="#5d5144" stroke-width="2"/>
+    </pattern>
+    <style>
+      .peek { animation: peek 5s ease-in-out infinite; }
+      .glow { animation: glow 5s ease-in-out infinite; }
+      .steam { animation: steam 4s ease-out infinite; opacity: 0; }
+      .steam.b { animation-delay: 1.3s; } .steam.c { animation-delay: 2.6s; }
+      @keyframes peek { 0%,15% { transform: translateY(70px); } 40%,75% { transform: translateY(0); } 100% { transform: translateY(70px); } }
+      @keyframes glow { 0%,30% { opacity: .2; } 45%,70% { opacity: 1; } 100% { opacity: .2; } }
+      @keyframes steam { 0% { opacity: 0; transform: translate(0,0) scale(.6); } 30% { opacity: .7; } 100% { opacity: 0; transform: translate(-20px,-60px) scale(1.4); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .peek { transform: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="150" fill="url(#dusk)"/>
+    <!-- the giant peeking over the wall -->
+    <g class="peek">
+      <path d="M840 150 L840 70 Q840 20 900 14 Q960 20 960 70 L960 150 Z" fill="#2a1a17"/>
+      <g class="glow">
+        <ellipse cx="880" cy="62" rx="11" ry="7" fill="#ffd54a"/><ellipse cx="920" cy="62" rx="11" ry="7" fill="#ffd54a"/>
+      </g>
+      <path d="M872 88 h56" stroke="#e8c9a0" stroke-width="3"/>
+      <path d="M876 88 v6 M886 88 v6 M896 88 v6 M906 88 v6 M916 88 v6 M926 88 v6" stroke="#e8c9a0" stroke-width="2"/>
+    </g>
+    <!-- steam -->
+    <g fill="#f1e6da">
+      <circle class="steam" cx="850" cy="80" r="14"/><circle class="steam b" cx="955" cy="76" r="16"/><circle class="steam c" cx="900" cy="70" r="12"/>
+    </g>
+    <!-- the wall -->
+    <rect x="0" y="96" width="1200" height="54" fill="url(#bricks)"/>
+    <rect x="0" y="90" width="1200" height="10" fill="#6d6052"/>
+    <!-- title plate -->
+    <rect x="40" y="26" width="560" height="64" rx="6" fill="#1d1414" stroke="#e8c9a0" stroke-width="2.5"/>
+    <g font-family="'Segoe UI', Verdana, Helvetica, Arial, sans-serif">
+      <text x="62" y="51" font-size="15" font-weight="800" fill="#ff9f43" letter-spacing="4">CHAPTER 2</text>
+      <text x="62" y="80" font-size="27" font-weight="900" fill="#f6efe6">Beyond the walls (aka production)</text>
+    </g>
+  </g>
+</svg>

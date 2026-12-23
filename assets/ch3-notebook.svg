@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Chapter 3: Dev Note, the rules of git blame</title>
+  <desc id="d">Rule 1: the dev whose name is written in the git blame shall fix the bug. Rule 2: if no fix is pushed within 40 seconds, the bug becomes works on my machine. Rule 3: a commit written on a Friday evening cannot be undone. Rule 4: the notebook does not accept merge conflicts.</desc>
+  <defs>
+    <clipPath id="c"><rect width="1200" height="420" rx="14"/></clipPath>
+    <style>
+      .apple { animation: bob 3s ease-in-out infinite; transform-origin: 1030px 300px; }
+      .line { stroke-dasharray: 520; stroke-dashoffset: 520; animation: write 1.4s ease-out forwards; }
+      .r2 { animation-delay: 1.2s; } .r3 { animation-delay: 2.4s; } .r4 { animation-delay: 3.6s; }
+      .rule { opacity: 0; animation: show .6s ease-out forwards; }
+      .t2 { animation-delay: 1.2s; } .t3 { animation-delay: 2.4s; } .t4 { animation-delay: 3.6s; }
+      .flicker { animation: flicker 4s steps(1) infinite; }
+      @keyframes bob { 0%,100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-10px) rotate(4deg); } }
+      @keyframes write { to { stroke-dashoffset: 0; } }
+      @keyframes show { to { opacity: 1; } }
+      @keyframes flicker { 0%, 88%, 92%, 100% { opacity: 1; } 90% { opacity: .3; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rule { opacity: 1; } .line { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="420" fill="#0a0a0c"/>
+    <!-- notebook -->
+    <rect x="48" y="40" width="820" height="340" rx="10" fill="#111114" stroke="#2a2a30" stroke-width="3"/>
+    <rect x="48" y="40" width="26" height="340" rx="6" fill="#1b1b20"/>
+    <g font-family="Georgia, 'Times New Roman', serif">
+      <text x="108" y="104" font-size="15" fill="#b81d24" letter-spacing="5" font-weight="700">CHAPTER 3</text>
+      <text class="flicker" x="106" y="150" font-size="46" fill="#ededed" font-style="italic" letter-spacing="2">DEV NOTE</text>
+      <text x="108" y="182" font-size="16" fill="#8a8a92" font-style="italic">How to use it</text>
+      <g font-size="19" fill="#e4e4e4">
+        <text class="rule" x="108" y="226">I.   The dev whose name is written in the git blame shall fix the bug.</text>
+        <text class="rule t2" x="108" y="264">II.  If no fix is pushed within 40 seconds, it becomes "works on my machine".</text>
+        <text class="rule t3" x="108" y="302">III. A commit written on a Friday evening cannot be undone.</text>
+        <text class="rule t4" x="108" y="340">IV.  The notebook does not accept merge conflicts.</text>
+      </g>
+      <g stroke="#b81d24" stroke-width="1.5" fill="none" opacity=".55">
+        <path class="line" d="M108 234 H760"/><path class="line r2" d="M108 272 H790"/>
+        <path class="line r3" d="M108 310 H640"/><path class="line r4" d="M108 348 H600"/>
+      </g>
+    </g>
+    <!-- red apple -->
+    <g class="apple">
+      <path d="M1030 250 C990 230 960 270 972 312 C984 356 1014 362 1030 350 C1046 362 1076 356 1088 312 C1100 270 1070 230 1030 250 Z" fill="#c8102e" stroke="#1b0a0c" stroke-width="3"/>
+      <path d="M1030 252 C1028 236 1032 224 1040 214" stroke="#4a2c1a" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M1040 226 C1056 214 1076 218 1082 230 C1066 238 1050 236 1040 226 Z" fill="#3f8f3a"/>
+      <ellipse cx="1004" cy="282" rx="7" ry="14" fill="#fff" opacity=".35"/>
+    </g>
+    <text x="1030" y="400" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#6c6c74" font-style="italic">fuel for debugging</text>
+  </g>
+</svg>

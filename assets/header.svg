@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="t">
+  <title id="t">Manas Bhatt. Web dev by day, sloth all the time.</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0a1a"/>
+      <stop offset="0.6" stop-color="#2a1640"/>
+      <stop offset="1" stop-color="#5a2330"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.55" stop-color="#ffb36b" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffb36b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff7a1a"/>
+      <stop offset="1" stop-color="#ffd166"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="340" rx="18"/></clipPath>
+    <style>
+      .spin { transform-origin: 0 0; animation: spin 1.6s linear infinite; }
+      .fly { animation: fly 7s linear infinite; }
+      .leaf { animation: drift 9s linear infinite; }
+      .leaf.b { animation-duration: 12s; animation-delay: -4s; }
+      .leaf.c { animation-duration: 10s; animation-delay: -7s; }
+      .twinkle { animation: twinkle 3s ease-in-out infinite; }
+      .twinkle.b { animation-delay: -1.5s; }
+      .sway { transform-origin: 1010px 92px; animation: sway 4s ease-in-out infinite; }
+      .blink { transform-origin: 0 0; animation: blink 5s steps(1) infinite; }
+      .type { clip-path: inset(0 100% 0 0); animation: type 3.2s steps(34) 0.6s forwards; }
+      .caret { animation: caret 0.8s steps(1) infinite; }
+      .zz { animation: zz 3s ease-out infinite; opacity: 0; }
+      .zz.b { animation-delay: 1s; } .zz.c { animation-delay: 2s; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes fly { 0% { transform: translate(-80px, 60px); } 100% { transform: translate(1300px, -40px); } }
+      @keyframes drift { 0% { transform: translate(1250px, -20px) rotate(0); } 100% { transform: translate(-60px, 360px) rotate(540deg); } }
+      @keyframes twinkle { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+      @keyframes sway { 0%,100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+      @keyframes blink { 0%, 92% { transform: scaleY(1); } 94% { transform: scaleY(0.1); } 96%, 100% { transform: scaleY(1); } }
+      @keyframes type { to { clip-path: inset(0 0 0 0); } }
+      @keyframes caret { 50% { opacity: 0; } }
+      @keyframes zz { 0% { opacity: 0; transform: translate(0, 0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translate(26px, -40px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .type { clip-path: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#sky)"/>
+
+    <!-- stars -->
+    <g fill="#fff">
+      <circle class="twinkle" cx="80" cy="40" r="1.6"/><circle class="twinkle b" cx="210" cy="90" r="1.2"/>
+      <circle class="twinkle" cx="330" cy="30" r="1.4"/><circle class="twinkle b" cx="520" cy="60" r="1.1"/>
+      <circle class="twinkle" cx="640" cy="24" r="1.6"/><circle class="twinkle b" cx="760" cy="80" r="1.2"/>
+      <circle class="twinkle" cx="1140" cy="40" r="1.4"/><circle class="twinkle b" cx="1180" cy="120" r="1"/>
+    </g>
+
+    <!-- moon -->
+    <circle cx="860" cy="120" r="140" fill="url(#moonGlow)"/>
+    <circle cx="860" cy="120" r="92" fill="#ffe1b0"/>
+    <circle cx="828" cy="98" r="14" fill="#f5c98c"/><circle cx="890" cy="140" r="20" fill="#f5c98c"/><circle cx="878" cy="82" r="8" fill="#f5c98c"/>
+
+    <!-- shuriken flying across -->
+    <g class="fly"><g class="spin">
+      <path d="M0-16L4-4L16 0L4 4L0 16L-4 4L-16 0L-4-4Z" fill="#c9d1e0" stroke="#1b1426" stroke-width="2"/>
+      <circle r="3" fill="#1b1426"/>
+    </g></g>
+
+    <!-- falling leaves -->
+    <g fill="#7bd389">
+      <path class="leaf" d="M0 0q8-10 16 0q-8 10-16 0z"/>
+      <path class="leaf b" d="M0 0q8-10 16 0q-8 10-16 0z" fill="#ff9f43"/>
+      <path class="leaf c" d="M0 0q8-10 16 0q-8 10-16 0z"/>
+    </g>
+
+    <!-- rooftops -->
+    <path d="M0 290 L0 250 L60 250 L60 230 L120 230 L120 255 L200 255 L200 215 L230 200 L260 215 L260 260 L340 260 L340 238 L420 238 L420 270 L520 270 L520 245 L560 225 L600 245 L600 275 L700 275 L700 250 L780 250 L780 230 L840 230 L840 262 L940 262 L940 236 L1000 214 L1060 236 L1060 268 L1200 268 L1200 340 L0 340 Z" fill="#120c1d"/>
+    <g fill="#ffcf6e" opacity=".85">
+      <rect x="80" y="262" width="8" height="10"/><rect x="226" y="228" width="8" height="10"/><rect x="360" y="252" width="8" height="10"/>
+      <rect x="560" y="256" width="8" height="10"/><rect x="800" y="244" width="8" height="10"/><rect x="990" y="246" width="8" height="10"/>
+    </g>
+
+    <!-- branch with the sloth ninja -->
+    <path d="M940 70 Q1040 60 1200 84" stroke="#3b2418" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <g transform="translate(-354 -32) scale(1.35)">
+    <g class="sway">
+      <!-- arms up to the branch -->
+      <path d="M992 74 L996 112 M1028 74 L1024 112" stroke="#8a6a4f" stroke-width="10" stroke-linecap="round"/>
+      <!-- body -->
+      <ellipse cx="1010" cy="140" rx="34" ry="38" fill="#9b7a5c"/>
+      <!-- face -->
+      <ellipse cx="1010" cy="132" rx="24" ry="20" fill="#e8d3b5"/>
+      <!-- eye patches -->
+      <ellipse cx="1000" cy="130" rx="8" ry="6" fill="#5a3f2c"/><ellipse cx="1020" cy="130" rx="8" ry="6" fill="#5a3f2c"/>
+      <g class="blink" style="transform-origin:1010px 130px">
+        <circle cx="1000" cy="130" r="2.6" fill="#fff"/><circle cx="1020" cy="130" r="2.6" fill="#fff"/>
+      </g>
+      <path d="M1004 142 q6 5 12 0" stroke="#3b2418" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- ninja headband with a plain spiral plate -->
+      <rect x="984" y="108" width="52" height="9" rx="3" fill="#2b3a67"/>
+      <rect x="1000" y="106" width="20" height="13" rx="2" fill="#c9d1e0" stroke="#1b1426" stroke-width="1.5"/>
+      <path d="M1010 112.5 m-3 0 a3 3 0 1 1 3 3 a5 5 0 1 1 -5 -5" stroke="#1b1426" stroke-width="1.4" fill="none"/>
+      <path d="M1036 112 q14 4 20 16 M1036 114 q10 8 12 20" stroke="#2b3a67" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <!-- laptop -->
+      <rect x="988" y="160" width="44" height="26" rx="3" fill="#1b1426"/>
+      <circle cx="1010" cy="173" r="3" fill="#ff7a1a"/>
+    </g>
+    <g font-family="Verdana, sans-serif" font-weight="700" fill="#ffd166">
+      <text class="zz" x="1046" y="104" font-size="16">z</text>
+      <text class="zz b" x="1046" y="104" font-size="20">z</text>
+      <text class="zz c" x="1046" y="104" font-size="24">Z</text>
+    </g>
+    </g>
+
+    <!-- title -->
+    <g font-family="'Segoe UI', Verdana, Helvetica, Arial, sans-serif">
+      <text x="64" y="112" font-size="20" font-weight="700" fill="#ff9f43" letter-spacing="6">HELLO, I'M</text>
+      <text x="60" y="180" font-size="74" font-weight="900" fill="url(#title)" letter-spacing="1">MANAS BHATT</text>
+      <g class="type">
+        <text x="64" y="226" font-size="24" font-weight="600" fill="#f2e9ff">Web dev by day. Sloth all the time.</text>
+      </g>
+      <rect class="caret" x="544" y="207" width="3" height="24" fill="#ff9f43"/>
+    </g>
+  </g>
+</svg>
