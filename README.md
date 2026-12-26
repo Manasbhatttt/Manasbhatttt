@@ -36,7 +36,7 @@ const manas = {
 
 <img src="assets/shadow-clones.svg" width="100%" alt="Shadow clone deploy jutsu: a sloth ninja makes a hand sign and four clones pop out of smoke onto four servers until all report healthy.">
 
-<img src="assets/missions.svg" width="100%" alt="Mission board. S rank: keep a concerts site fast for everyone. A rank: go deeper into AI and cloud. B rank: earn the Computer Science degree, complete. D rank: wake up before noon, failed.">
+<img src="assets/mission-board.svg" width="100%" alt="Mission board. S rank: keep a concerts site fast for everyone. A rank: go deeper into AI and cloud. B rank: earn the Computer Science degree, complete. D rank: wake up before noon, failed.">
 
 <img src="assets/ch2-walls.svg" width="100%" alt="Chapter 2: Beyond the walls, also known as production">
 
