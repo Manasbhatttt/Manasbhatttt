@@ -19,7 +19,7 @@
 const manas = {
   dayJob:     "web developer (Laravel, Postgres, AWS)",
   nightJob:   "napping professionally",
-  studying:   "Computer Science",
+  education:  "Computer Science graduate 🎓",
   into:       ["AI", "cloud", "systems that scale without paging me at 3 am"],
   ninjaWay:   "ship it, then nap. never give up on a bug. eventually.",
   chakraType: "caffeine",
@@ -34,15 +34,17 @@ const manas = {
 
 <img src="assets/jutsu.svg" width="100%" alt="Jutsu mastery: Laravel and PHP 85%, Postgres 78%, AWS 72%, JavaScript 75%, Python 65%, napping 100%.">
 
-<img src="assets/missions.svg" width="100%" alt="Mission board. S rank: keep a concerts site fast for everyone. A rank: go deeper into AI and cloud. B rank: finish the Computer Science degree. D rank: wake up before noon, failed.">
+<img src="assets/shadow-clones.svg" width="100%" alt="Shadow clone deploy jutsu: a sloth ninja makes a hand sign and four clones pop out of smoke onto four servers until all report healthy.">
+
+<img src="assets/missions.svg" width="100%" alt="Mission board. S rank: keep a concerts site fast for everyone. A rank: go deeper into AI and cloud. B rank: earn the Computer Science degree, complete. D rank: wake up before noon, failed.">
 
 <img src="assets/ch2-walls.svg" width="100%" alt="Chapter 2: Beyond the walls, also known as production">
 
 > Every deploy is an expedition beyond the walls. These are the field reports.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Manasbhatttt&show_icons=true&hide_rank=true&hide_border=true&bg_color=14101f&title_color=ff9f43&icon_color=ff7a1a&text_color=e8dccb&ring_color=ff7a1a&custom_title=Expedition%20report" height="170" alt="GitHub stats for Manasbhatttt">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manasbhatttt&layout=compact&hide_border=true&bg_color=14101f&title_color=ff9f43&text_color=e8dccb&custom_title=Weapons%20of%20choice" height="170" alt="Most used languages">
+  <img src="https://raw.githubusercontent.com/Manasbhatttt/Manasbhatttt/output/stats.svg" width="49%" alt="Expedition report: my GitHub stats">
+  <img src="https://raw.githubusercontent.com/Manasbhatttt/Manasbhatttt/output/languages.svg" width="49%" alt="Weapons of choice: my most used languages">
 </p>
 
 <p align="center">
