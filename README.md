@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/rank-genin%20of%20the%20web-ff7a1a?style=flat-square&labelColor=14101f" alt="Rank: genin of the web">
   <img src="https://img.shields.io/badge/special%20technique-sloth%20style-9b7a5c?style=flat-square&labelColor=14101f" alt="Special technique: sloth style">
   <img src="https://img.shields.io/badge/based%20in-Dehradun-2b3a67?style=flat-square&labelColor=14101f" alt="Based in Dehradun">
+  <a href="https://manasbhatt.cv"><img src="https://img.shields.io/badge/portfolio-manasbhatt.cv-ff7a1a?style=flat-square&labelColor=14101f" alt="Portfolio: manasbhatt.cv"></a>
   <img src="https://komarev.com/ghpvc/?username=Manasbhatttt&style=flat-square&color=ff7a1a&label=village+visitors" alt="Profile views">
 </p>
 
