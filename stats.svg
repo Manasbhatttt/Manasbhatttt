@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="210" viewBox="0 0 460 210" role="img" aria-label="Expedition report">
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+    @keyframes fade { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    .spin { animation: spin 2.4s linear infinite; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes pulse { 50% { transform: scale(1.08); opacity: .8; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fade { opacity: 1; } }
+  </style>
+  <rect x="1" y="1" width="458" height="208" rx="12" fill="#14101f" stroke="#2a2140" stroke-width="2"/>
+  <text x="24" y="38" font-size="20" font-weight="800" fill="#ff9f43">Expedition report</text>
+  <g class="fade" style="animation-delay:0.00s">
+    <path transform="translate(26 61) scale(.55)" d="M10 0 L13 7 L20 10 L13 13 L10 20 L7 13 L0 10 L7 7 Z" fill="#ff7a1a"/>
+    <text x="46" y="72" font-size="13.5" font-weight="600" fill="#e8dccb">Contributions this year:</text>
+    <text x="250" y="72" font-size="13.5" font-weight="800" fill="#ffffff">873</text>
+  </g>
+  <g class="fade" style="animation-delay:0.15s">
+    <path transform="translate(26 83) scale(.55)" d="M10 0 L13 7 L20 10 L13 13 L10 20 L7 13 L0 10 L7 7 Z" fill="#ff7a1a"/>
+    <text x="46" y="94" font-size="13.5" font-weight="600" fill="#e8dccb">Commits this year:</text>
+    <text x="250" y="94" font-size="13.5" font-weight="800" fill="#ffffff">858</text>
+  </g>
+  <g class="fade" style="animation-delay:0.30s">
+    <path transform="translate(26 105) scale(.55)" d="M10 0 L13 7 L20 10 L13 13 L10 20 L7 13 L0 10 L7 7 Z" fill="#ff7a1a"/>
+    <text x="46" y="116" font-size="13.5" font-weight="600" fill="#e8dccb">Pull requests:</text>
+    <text x="250" y="116" font-size="13.5" font-weight="800" fill="#ffffff">6</text>
+  </g>
+  <g class="fade" style="animation-delay:0.45s">
+    <path transform="translate(26 127) scale(.55)" d="M10 0 L13 7 L20 10 L13 13 L10 20 L7 13 L0 10 L7 7 Z" fill="#ff7a1a"/>
+    <text x="46" y="138" font-size="13.5" font-weight="600" fill="#e8dccb">Issues:</text>
+    <text x="250" y="138" font-size="13.5" font-weight="800" fill="#ffffff">0</text>
+  </g>
+  <g class="fade" style="animation-delay:0.60s">
+    <path transform="translate(26 149) scale(.55)" d="M10 0 L13 7 L20 10 L13 13 L10 20 L7 13 L0 10 L7 7 Z" fill="#ff7a1a"/>
+    <text x="46" y="160" font-size="13.5" font-weight="600" fill="#e8dccb">Stars earned:</text>
+    <text x="250" y="160" font-size="13.5" font-weight="800" fill="#ffffff">0</text>
+  </g>
+  <g class="fade" style="animation-delay:0.75s">
+    <path transform="translate(26 171) scale(.55)" d="M10 0 L13 7 L20 10 L13 13 L10 20 L7 13 L0 10 L7 7 Z" fill="#ff7a1a"/>
+    <text x="46" y="182" font-size="13.5" font-weight="600" fill="#e8dccb">Public repos:</text>
+    <text x="250" y="182" font-size="13.5" font-weight="800" fill="#ffffff">9</text>
+  </g>
+  <g transform="translate(372 120)">
+    <circle r="46" fill="none" stroke="#ff7a1a" stroke-width="3" opacity=".35" class="pulse"/>
+    <circle r="38" fill="#1d1430" stroke="#ff7a1a" stroke-width="2"/>
+    <g class="spin"><path d="M0 -30 L7 -7 L30 0 L7 7 L0 30 L-7 7 L-30 0 L-7 -7 Z" fill="#c9d1e0" stroke="#1b1426" stroke-width="2"/><circle r="5" fill="#14101f"/></g>
+  </g>
+</svg>

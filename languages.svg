@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="210" viewBox="0 0 460 210" role="img" aria-label="Weapons of choice">
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+    @keyframes fade { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.2s cubic-bezier(.2,.8,.2,1) forwards; transform: scaleX(0); }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .grow { transform: none; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fade { opacity: 1; } }
+  </style>
+  <rect x="1" y="1" width="458" height="208" rx="12" fill="#14101f" stroke="#2a2140" stroke-width="2"/>
+  <text x="24" y="38" font-size="20" font-weight="800" fill="#ff9f43">Weapons of choice</text>
+  <clipPath id="bar"><rect x="24" y="58" width="412" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#bar)"><g class="grow"><rect x="24.0" y="58" width="324.1" height="10" fill="#3178c6"/><rect x="348.1" y="58" width="52.6" height="10" fill="#f1e05a"/><rect x="400.7" y="58" width="16.4" height="10" fill="#663399"/><rect x="417.1" y="58" width="9.2" height="10" fill="#3572A5"/><rect x="426.3" y="58" width="6.9" height="10" fill="#e34c26"/><rect x="433.1" y="58" width="2.4" height="10" fill="#012456"/></g></g>
+  <g class="fade" style="animation-delay:0.30s">
+    <circle cx="30" cy="99" r="6" fill="#3178c6"/>
+    <text x="44" y="104" font-size="13.5" fill="#e8dccb">TypeScript 78.66%</text>
+  </g>
+  <g class="fade" style="animation-delay:0.42s">
+    <circle cx="246" cy="99" r="6" fill="#f1e05a"/>
+    <text x="260" y="104" font-size="13.5" fill="#e8dccb">JavaScript 12.78%</text>
+  </g>
+  <g class="fade" style="animation-delay:0.54s">
+    <circle cx="30" cy="131" r="6" fill="#663399"/>
+    <text x="44" y="136" font-size="13.5" fill="#e8dccb">CSS 3.97%</text>
+  </g>
+  <g class="fade" style="animation-delay:0.66s">
+    <circle cx="246" cy="131" r="6" fill="#3572A5"/>
+    <text x="260" y="136" font-size="13.5" fill="#e8dccb">Python 2.22%</text>
+  </g>
+  <g class="fade" style="animation-delay:0.78s">
+    <circle cx="30" cy="163" r="6" fill="#e34c26"/>
+    <text x="44" y="168" font-size="13.5" fill="#e8dccb">HTML 1.67%</text>
+  </g>
+  <g class="fade" style="animation-delay:0.90s">
+    <circle cx="246" cy="163" r="6" fill="#012456"/>
+    <text x="260" y="168" font-size="13.5" fill="#e8dccb">PowerShell 0.59%</text>
+  </g>
+</svg>
